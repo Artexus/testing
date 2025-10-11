@@ -9,7 +9,7 @@ import (
 func Webhook(c *gin.Context) {
 	log.Println(c.Request.Body)
 
-	c.JSON(http, "OK")
+	c.JSON(200, "OK")
 }
 
 func main() {
